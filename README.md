@@ -18,5 +18,7 @@ A case exits with code 0 when it behaves as the table says. CI is green only whe
 
 To try another version: `dotnet run -c Release -p:MauiVersion=10.0.60 -- page-wins`
 
+- Issue: https://github.com/dotnet/maui/issues/42448
+- CI run: https://github.com/TheCodeTraveler/maui-shell-tabbar-visibility-stuck-repro/actions/runs/51824915873
 
 Drafted by Brandon's Claude (AI) on Brandon's behalf.
